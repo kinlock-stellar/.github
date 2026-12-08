@@ -4,7 +4,7 @@ set -euo pipefail
 echo "Seeding additional Wave issues..."
 
 # 1. KINLOCK-CONTRACTS
-gh issue create --repo Kinlock-Org/kinlock-contracts \
+gh issue create --repo kinlock-stellar/kinlock-contracts \
   --title "test(contract): boundary timestamp tests for exact unlock_at and expires_at ledger times" \
   --label "wave,area:contract,tier/trivial" \
   --body "### Task
@@ -45,7 +45,7 @@ Tier: \`tier/trivial\` · Effort: ~1 hour · Points: 100
 \`M1-07\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-contracts \
+gh issue create --repo kinlock-stellar/kinlock-contracts \
   --title "docs(contract): document storage footprint and TTL math for max lock duration" \
   --label "documentation,wave,area:contract,tier/trivial" \
   --body "### Task
@@ -73,7 +73,7 @@ Tier: \`tier/trivial\` · Effort: ~1 hour · Points: 100
 "
 
 # 2. KINLOCK-SDK
-gh issue create --repo Kinlock-Org/kinlock-sdk \
+gh issue create --repo kinlock-stellar/kinlock-sdk \
   --title "test(sdk): Zod boundary fuzzing for malformed and invalid Stellar addresses" \
   --label "wave,area:sdk,tier/trivial" \
   --body "### Task
@@ -96,7 +96,7 @@ Tier: \`tier/trivial\` · Effort: ~1 hour · Points: 100
 \`M2-05\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-sdk \
+gh issue create --repo kinlock-stellar/kinlock-sdk \
   --title "feat(indexer): backfill command to replay chain events from deployment block" \
   --label "wave,area:indexer,tier/high" \
   --body "### Task
@@ -121,7 +121,7 @@ Tier: \`tier/high\` · Effort: ~3 days · Points: 200
 "
 
 # 3. KINLOCK-APP
-gh issue create --repo Kinlock-Org/kinlock-app \
+gh issue create --repo kinlock-stellar/kinlock-app \
   --title "perf(app): mobile viewport audit and touch target minimum sizing" \
   --label "accessibility,wave,area:app,tier/medium" \
   --body "### Task
@@ -145,7 +145,7 @@ Tier: \`tier/medium\` · Effort: ~1 day · Points: 150
 \`M3-17\`, \`M3-18\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-app \
+gh issue create --repo kinlock-stellar/kinlock-app \
   --title "test(app): unit tests for wallet disconnection and rejected transaction states" \
   --label "wave,area:app,tier/medium" \
   --body "### Task
@@ -169,7 +169,7 @@ Tier: \`tier/medium\` · Effort: ~1 day · Points: 150
 "
 
 # 4. KINLOCK-REGISTRY
-gh issue create --repo Kinlock-Org/kinlock-registry \
+gh issue create --repo kinlock-stellar/kinlock-registry \
   --title "feat(registry): automated check for attester country permissions in CI" \
   --label "wave,area:registry,tier/medium" \
   --body "### Task
@@ -192,7 +192,7 @@ Tier: \`tier/medium\` · Effort: ~4 hours · Points: 150
 \`M1-29\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-registry \
+gh issue create --repo kinlock-stellar/kinlock-registry \
   --title "docs(registry): step-by-step attester key rotation guide and verification" \
   --label "documentation,wave,area:registry,tier/trivial" \
   --body "### Task

@@ -2,17 +2,17 @@
 set -euo pipefail
 
 # seed-wave-issues.sh
-# Seeds high-impact, scoped Wave contributor issues across Kinlock-Org repositories.
+# Seeds high-impact, scoped Wave contributor issues across kinlock-stellar repositories.
 # Adheres strictly to .github/docs/wave-issue-format.md.
 
-echo "Seeding Drips Wave issues across Kinlock-Org..."
+echo "Seeding Drips Wave issues across kinlock-stellar..."
 
 # -------------------------------------------------------------
 # 1. KINLOCK-CONTRACTS
 # -------------------------------------------------------------
-echo "Creating issues in Kinlock-Org/kinlock-contracts..."
+echo "Creating issues in kinlock-stellar/kinlock-contracts..."
 
-gh issue create --repo Kinlock-Org/kinlock-contracts \
+gh issue create --repo kinlock-stellar/kinlock-contracts \
   --title "test(contract): expand budget assertion tests for release, refund, and decline" \
   --label "wave,area:contract,tier/medium" \
   --body "### Task
@@ -74,7 +74,7 @@ Tier: \`tier/medium\` · Rough effort: ~1 day · Wave points: 150
 \`M1-16\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-contracts \
+gh issue create --repo kinlock-stellar/kinlock-contracts \
   --title "test(contract): verify token removal from allowlist with open active locks" \
   --label "wave,area:contract,tier/medium" \
   --body "### Task
@@ -139,9 +139,9 @@ Tier: \`tier/medium\` · Rough effort: ~4 hours · Wave points: 150
 # -------------------------------------------------------------
 # 2. KINLOCK-SDK
 # -------------------------------------------------------------
-echo "Creating issues in Kinlock-Org/kinlock-sdk..."
+echo "Creating issues in kinlock-stellar/kinlock-sdk..."
 
-gh issue create --repo Kinlock-Org/kinlock-sdk \
+gh issue create --repo kinlock-stellar/kinlock-sdk \
   --title "feat(sdk): exponential backoff and retry helper for transient Soroban RPC rate limits" \
   --label "wave,area:sdk,tier/medium" \
   --body "### Task
@@ -197,7 +197,7 @@ Tier: \`tier/medium\` · Rough effort: ~1 day · Wave points: 150
 \`M2-04\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-sdk \
+gh issue create --repo kinlock-stellar/kinlock-sdk \
   --title "test(sdk): PGlite in-memory integration tests for concurrent lock events ingestion" \
   --label "wave,area:indexer,tier/medium" \
   --body "### Task
@@ -241,9 +241,9 @@ Tier: \`tier/medium\` · Rough effort: ~4 hours · Wave points: 150
 # -------------------------------------------------------------
 # 3. KINLOCK-APP
 # -------------------------------------------------------------
-echo "Creating issues in Kinlock-Org/kinlock-app..."
+echo "Creating issues in kinlock-stellar/kinlock-app..."
 
-gh issue create --repo Kinlock-Org/kinlock-app \
+gh issue create --repo kinlock-stellar/kinlock-app \
   --title "feat(app): export and display QR code on claim and receipt pages" \
   --label "wave,area:app,tier/medium" \
   --body "### Task
@@ -289,7 +289,7 @@ Tier: \`tier/medium\` · Rough effort: ~1 day · Wave points: 150
 \`M3-07\`, \`M3-13\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-app \
+gh issue create --repo kinlock-stellar/kinlock-app \
   --title "feat(app): CSV export for payee lock history in /payee dashboard" \
   --label "wave,area:app,tier/medium" \
   --body "### Task
@@ -338,9 +338,9 @@ Tier: \`tier/medium\` · Rough effort: ~4 hours · Wave points: 150
 # -------------------------------------------------------------
 # 4. KINLOCK-REGISTRY
 # -------------------------------------------------------------
-echo "Creating issues in Kinlock-Org/kinlock-registry..."
+echo "Creating issues in kinlock-stellar/kinlock-registry..."
 
-gh issue create --repo Kinlock-Org/kinlock-registry \
+gh issue create --repo kinlock-stellar/kinlock-registry \
   --title "feat(registry): CLI interactive helper to generate new payee template file" \
   --label "wave,area:registry,tier/trivial" \
   --body "### Task
@@ -382,7 +382,7 @@ Tier: \`tier/trivial\` · Rough effort: ~2 hours · Wave points: 100
 \`M1-24\`
 "
 
-gh issue create --repo Kinlock-Org/kinlock-registry \
+gh issue create --repo kinlock-stellar/kinlock-registry \
   --title "test(registry): expand schema validation tests for edge-case Unicode names and accents" \
   --label "wave,area:registry,tier/trivial" \
   --body "### Task
