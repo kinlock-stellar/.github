@@ -4,7 +4,7 @@ Lock USDC on Stellar for a verified payee anywhere in the world. Funds can only 
 
 Worldwide by design, launched market by market. Testnet only until audit and legal review.
 
-**Live app (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-org.github.io](https://kinlock-org.github.io) · **Indexer:** [health endpoint](https://indexer-production-705a.up.railway.app/health)
+**Live app (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io) · **Indexer:** [health endpoint](https://indexer-production-705a.up.railway.app/health)
 
 ## What it does
 
@@ -17,13 +17,12 @@ A sender locks USDC to a payee — a school or a landlord — that a named attes
 
 | Repo | What it is |
 |---|---|
-| [`kinlock-contracts`](https://github.com/Kinlock-Org/kinlock-contracts) | The Soroban contract (registry + vault in one), 107 unit tests, property tests over invariants 1–10, deploy tooling, generated TS bindings |
-| [`kinlock-sdk`](https://github.com/Kinlock-Org/kinlock-sdk) | `@kinlock/sdk` typed client (v0.3.0) and the event indexer + list API, running on testnet |
-| [`kinlock-app`](https://github.com/Kinlock-Org/kinlock-app) | Next.js app: request, send, claim, receipts. Core money flows read the chain |
-| [`kinlock-registry`](https://github.com/Kinlock-Org/kinlock-registry) | Public payee and attester JSON, schemas, and the CI that binds it to the contract |
-| [`Kinlock-Org.github.io`](https://github.com/Kinlock-Org/Kinlock-Org.github.io) | Hosted docs site, and where documentation issues across all repos get filed |
-| [`kinlock-ramp`](https://github.com/Kinlock-Org/kinlock-ramp) | **Conditional and empty.** Anchor cash-out integration, created only if the M0 spike finds a viable route |
-| [`.github`](https://github.com/Kinlock-Org/.github) | This repo: org profile, community files, canonical docs, 30 ADRs, roadmap tooling |
+| [`kinlock-contracts`](https://github.com/kinlock-stellar/kinlock-contracts) | The Soroban contract (registry + vault in one), 107 unit tests, property tests over invariants 1–10, deploy tooling, generated TS bindings |
+| [`kinlock-sdk`](https://github.com/kinlock-stellar/kinlock-sdk) | `@kinlock/sdk` typed client (v0.3.3) and the event indexer + list API, running on testnet |
+| [`kinlock-app`](https://github.com/kinlock-stellar/kinlock-app) | Next.js app: request, send, claim, receipts. Core money flows read the chain |
+| [`kinlock-registry`](https://github.com/kinlock-stellar/kinlock-registry) | Public payee and attester JSON, schemas, and the CI that binds it to the contract |
+| [`kinlock-stellar.github.io`](https://github.com/kinlock-stellar/kinlock-stellar.github.io) | Hosted docs site, and where documentation issues across all repos get filed |
+| [`.github`](https://github.com/kinlock-stellar/.github) | This repo: org profile, community files, canonical docs, 30 ADRs, roadmap tooling |
 
 Dependency flow: `contracts` → generated bindings → `sdk` → `app`. `registry` is data only.
 
@@ -31,7 +30,7 @@ Dependency flow: `contracts` → generated bindings → `sdk` → `app`. `regist
 
 Building ran ahead of plan: the contract and SDK exist and are deployed to testnet, started at the owner's request before the M0 gate closed. Current work is hardening the contract (integration and budget tests, internal review), finishing the app (payee dashboard, attester tooling, the E2E pass), and clearing Phase 0. The M0 validation — interviews, cost model, per-market cash-out spike, counsel — is still open, and nothing moves to mainnet before an external audit and a per-market legal review.
 
-Row-level status, dependencies, and gates live in [`docs/ROADMAP.md`](https://github.com/Kinlock-Org/.github/blob/main/docs/ROADMAP.md). It is the authoritative record and is current to within a day.
+Row-level status, dependencies, and gates live in [`docs/ROADMAP.md`](https://github.com/kinlock-stellar/.github/blob/main/docs/ROADMAP.md). It is the authoritative record and is current to within a day.
 
 ## Principles we don't trade away
 
@@ -52,25 +51,24 @@ Row-level status, dependencies, and gates live in [`docs/ROADMAP.md`](https://gi
 
 ## Contributing
 
-Start with [`docs/ARCHITECTURE_ESSENTIALS.md`](https://github.com/Kinlock-Org/.github/blob/main/docs/ARCHITECTURE_ESSENTIALS.md) (one screen), then [`AGENTS.md`](https://github.com/Kinlock-Org/.github/blob/main/templates/AGENTS.md), which applies to humans as much as to AI agents: what an agent may do freely, what needs a human first, and the eleven hard rules.
+Start with [`docs/ARCHITECTURE_ESSENTIALS.md`](https://github.com/kinlock-stellar/.github/blob/main/docs/ARCHITECTURE_ESSENTIALS.md) (one screen), then [`AGENTS.md`](https://github.com/kinlock-stellar/.github/blob/main/templates/AGENTS.md), which applies to humans as much as to AI agents: what an agent may do freely, what needs a human first, and the eleven hard rules.
 
 - **Every pull request updates `ROADMAP.md`** in the same PR — statuses, new rows, and a Changelog entry. CI (`roadmap-check`) fails the PR if it doesn't. There are no exceptions for small changes.
 - Contract entry points, storage layout, events, constants, errors, auth, and anything that changes where funds can go are **ask-first** and labeled `security-sensitive`.
 - Good scoped work for contributors is tracked under the `wave` and `good first issue` labels; see each repo's `CONTRIBUTING.md`.
-- Security vulnerabilities: report privately per [`SECURITY.md`](https://github.com/Kinlock-Org/.github/blob/main/SECURITY.md), never in a public issue.
-- Found a documentation gap anywhere in Kinlock? File it at [`Kinlock-Org.github.io`](https://github.com/Kinlock-Org/Kinlock-Org.github.io/issues/new/choose) with the repo's `area:` label, not as a one-off issue in whichever repo you happened to be reading.
+- Security vulnerabilities: report privately per [`SECURITY.md`](https://github.com/kinlock-stellar/.github/blob/main/SECURITY.md), never in a public issue.
+- Found a documentation gap anywhere in Kinlock? File it at [`kinlock-stellar.github.io`](https://github.com/kinlock-stellar/kinlock-stellar.github.io/issues/new/choose) with the repo's `area:` label, not as a one-off issue in whichever repo you happened to be reading.
 
 ## Maintainers
 
 | Name | Role | GitHub | Contact |
 |---|---|---|---|
-| Adenike Ajala | Core Maintainer (Smart Contracts & Protocol) | [@abrcrmb](https://github.com/abrcrmb) | [Email](mailto:adenikeajala2018@gmail.com) |
-| Ayobami Yazar | Core Maintainer (Full-Stack & Integrations) | [@YazarAyobami](https://github.com/YazarAyobami) | [Email](mailto:Yazarayobami76@gmail.com) |
+| king-daveed | Core Maintainer | [@king-daveed](https://github.com/king-daveed) | [Email](mailto:davidayobami123@gmail.com) |
 
 ## Community & Discussions
 
-- **Discussions:** [GitHub Discussions](https://github.com/orgs/Kinlock-Org/discussions)
-- **Documentation Portal:** [kinlock-org.github.io](https://kinlock-org.github.io)
+- **Discussions:** [GitHub Discussions](https://github.com/orgs/kinlock-stellar/discussions)
+- **Documentation Portal:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io)
 - **Live Testnet Demo:** [kinlock-app.vercel.app](https://kinlock-app.vercel.app)
 
 Apache-2.0.

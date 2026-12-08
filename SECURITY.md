@@ -1,8 +1,7 @@
 # Security policy
 
 Kinlock handles user-authorized escrow transactions on Stellar. If you discover a security vulnerability, privacy defect, or invariant violation, **do not open a public issue.** Report it privately through GitHub's "Report a vulnerability" (Private Security Advisories) on the affected repository, or email the maintainers directly:
-- `adenikeajala2018@gmail.com`
-- `Yazarayobami76@gmail.com`
+- `davidayobami123@gmail.com`
 
 ## Response & Disclosure Timelines
 

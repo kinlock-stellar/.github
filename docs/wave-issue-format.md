@@ -5,7 +5,7 @@ and from AI agents under `AGENTS.md`. Both need the same thing: a task whose sco
 completion test are written down before anyone starts. This document defines the one format every
 Kinlock issue uses, the tiers that map to Wave points, and who decides what.
 
-Canonical copy: `Kinlock-Org/.github/docs/wave-issue-format.md`. It is not synced into code repos;
+Canonical copy: `kinlock-stellar/.github/docs/wave-issue-format.md`. It is not synced into code repos;
 issues and templates reference it by URL.
 
 The format is checked against Drips' [guide for maintainers](https://www.drips.network/blog/posts/creating-meaningful-issues)

@@ -7,7 +7,7 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
-HEADER='> Synced from Kinlock-Org/.github. Do not edit here.'
+HEADER='> Synced from kinlock-stellar/.github. Do not edit here.'
 DOCS=(PRD.md ARCHITECTURE.md ARCHITECTURE_ESSENTIALS.md ERRORS.md EVENTS.md)
 
 check=0
