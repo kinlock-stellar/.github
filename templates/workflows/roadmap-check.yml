@@ -1,5 +1,4 @@
 # Fails a PR that doesn't change ROADMAP.md or doesn't add a Changelog row (AGENTS.md §12).
-# DRAFT (ask-first: CI).
 name: roadmap-check
 on:
   pull_request:

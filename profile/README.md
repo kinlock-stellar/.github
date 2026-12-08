@@ -4,7 +4,7 @@ Lock USDC on Stellar for a verified payee anywhere in the world. Funds can only 
 
 Worldwide by design, launched market by market. Testnet only until audit and legal review.
 
-**Live app (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io) · **Indexer:** [health endpoint](https://indexer-production-705a.up.railway.app/health)
+**Live app (testnet):** [kinlock-app.vercel.app](https://kinlock-app.vercel.app) · **Docs:** [kinlock-stellar.github.io](https://kinlock-stellar.github.io) · **Indexer:** self-hosted from [`services/indexer`](https://github.com/kinlock-stellar/kinlock-sdk/tree/main/services/indexer)
 
 ## What it does
 
@@ -17,12 +17,12 @@ A sender locks USDC to a payee — a school or a landlord — that a named attes
 
 | Repo | What it is |
 |---|---|
-| [`kinlock-contracts`](https://github.com/kinlock-stellar/kinlock-contracts) | The Soroban contract (registry + vault in one), 107 unit tests, property tests over invariants 1–10, deploy tooling, generated TS bindings |
-| [`kinlock-sdk`](https://github.com/kinlock-stellar/kinlock-sdk) | `@kinlock/sdk` typed client (v0.3.3) and the event indexer + list API, running on testnet |
+| [`kinlock-contracts`](https://github.com/kinlock-stellar/kinlock-contracts) | The Soroban contract (registry + vault in one), 116 unit tests, property tests over invariants 1–10, deploy tooling, generated TS bindings |
+| [`kinlock-sdk`](https://github.com/kinlock-stellar/kinlock-sdk) | `@kinlock/sdk` typed client (v0.3.3) and the event indexer + list API, deployable from `services/indexer` |
 | [`kinlock-app`](https://github.com/kinlock-stellar/kinlock-app) | Next.js app: request, send, claim, receipts. Core money flows read the chain |
 | [`kinlock-registry`](https://github.com/kinlock-stellar/kinlock-registry) | Public payee and attester JSON, schemas, and the CI that binds it to the contract |
 | [`kinlock-stellar.github.io`](https://github.com/kinlock-stellar/kinlock-stellar.github.io) | Hosted docs site, and where documentation issues across all repos get filed |
-| [`.github`](https://github.com/kinlock-stellar/.github) | This repo: org profile, community files, canonical docs, 30 ADRs, roadmap tooling |
+| [`.github`](https://github.com/kinlock-stellar/.github) | This repo: org profile, community files, canonical docs, 32 ADRs, roadmap tooling |
 
 Dependency flow: `contracts` → generated bindings → `sdk` → `app`. `registry` is data only.
 
